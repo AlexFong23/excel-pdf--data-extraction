@@ -1,0 +1,22 @@
+# Company data: NEVER pushed to git
+CO PROVEEDORES/
+data/
+output/
+
+# Python / Jupyter environment and generated files
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Loose Excel and PDF files (certificates and results contain client data)
+*.xlsx
+*.xls
+*.pdf
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/

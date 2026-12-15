@@ -1,0 +1,14 @@
+# Direct dependencies of the project (the rest is installed as a dependency of these)
+pandas>=2.2
+openpyxl>=3.1      # read and write .xlsx
+xlrd>=2.0          # read old .xls files
+pycountry>=24.6    # country codes and names
+pdfplumber>=0.11   # phase 2: read PDF
+
+# Notebooks
+jupyterlab>=4.0
+ipykernel>=6.29
+nbstripout>=0.7    # stores notebooks in git without results
+
+# Code quality
+pyflakes>=3.2

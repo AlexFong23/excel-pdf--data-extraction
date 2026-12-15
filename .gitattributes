@@ -1,0 +1,3 @@
+# Notebooks are stored in git without results (see CONTRIBUTING.md)
+*.ipynb filter=nbstripout
+*.ipynb diff=ipynb
